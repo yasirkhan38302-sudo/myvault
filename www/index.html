@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MyVault</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="lock">
+  <h1>🔐 MyVault</h1>
+  <p id="lt"></p>
+  <input id="pin" type="password" placeholder="PIN / Password" autocomplete="off">
+  <button id="go">Unlock</button>
+  <p id="err"></p>
+</section>
+<section id="main" hidden>
+  <header>
+    <b>🔐 MyVault</b>
+    <label class="btn">＋ Add files<input id="add" type="file" multiple hidden></label>
+    <button id="lk">Lock</button>
+  </header>
+  <p id="msg"></p>
+  <div id="grid"></div>
+</section>
+<div id="view" hidden></div>
+<script src="crypto.js"></script>
+<script src="storage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
